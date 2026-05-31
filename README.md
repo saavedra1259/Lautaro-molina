@@ -2,9 +2,9 @@
 
 Bienvenido a este repositorio de prueba.
 
-## Descripion
+## Descripción
 
-Este es un proyecto de ejenplo para aprender a usar GitHub.
+Este es un proyecto de ejemplo para aprender a usar GitHub.
 Los contributores son bienvenidos.
 
 ## Como contribuir
